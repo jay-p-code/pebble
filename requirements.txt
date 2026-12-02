@@ -1,0 +1,8 @@
+streamlit>=1.35.0
+crewai>=0.80.0
+crewai-tools>=0.15.0
+crewai[google-genai]
+reportlab>=4.0.0
+razorpay>=1.4.1
+python-dotenv>=1.0.0
+qrcode[pil]>=7.4.2
